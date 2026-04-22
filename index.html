@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Thi thử trắc nghiệm địa lí dịch vụ</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="page-shell">
+    <header class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">Web thi thử trắc nghiệm</p>
+        <h1>Ôn tập 40 câu đầu</h1>
+        <p class="hero-text">
+          Bộ đề này gồm các câu từ 1 đến 40, có chấm điểm tự động, hiện câu sai và đáp án đúng ngay sau khi nộp bài.
+        </p>
+      </div>
+
+      <div class="hero-panel">
+        <div class="stat-card">
+          <span class="stat-label">Đã chọn</span>
+          <strong id="answered-count">0/40</strong>
+        </div>
+        <div class="stat-card">
+          <span class="stat-label">Chưa làm</span>
+          <strong id="remaining-count">40</strong>
+        </div>
+        <div class="stat-card">
+          <span class="stat-label">Thời gian</span>
+          <strong id="timer">30:00</strong>
+        </div>
+      </div>
+    </header>
+
+    <section class="toolbar">
+      <div class="toolbar-copy">
+        <h2>Bài làm</h2>
+        <p>Chọn một đáp án cho mỗi câu. Bạn có thể nộp bài bất cứ lúc nào.</p>
+      </div>
+      <div class="toolbar-actions">
+        <button id="submit-btn" class="button primary" type="button">Nộp bài</button>
+        <button id="reset-btn" class="button secondary" type="button">Làm lại</button>
+      </div>
+    </section>
+
+    <section id="result-panel" class="result-panel hidden" aria-live="polite">
+      <div>
+        <p class="eyebrow">Kết quả</p>
+        <h2 id="result-title">Bạn đã hoàn thành bài thi</h2>
+        <p id="result-text"></p>
+      </div>
+      <div id="result-meta" class="result-meta"></div>
+      <div id="review-list" class="review-list"></div>
+    </section>
+
+    <form id="quiz-form" class="quiz-form"></form>
+  </div>
+
+  <template id="question-template">
+    <article class="question-card">
+      <div class="question-top">
+        <span class="question-number"></span>
+        <span class="question-status">Chưa chọn</span>
+      </div>
+      <fieldset>
+        <legend class="question-text"></legend>
+        <div class="options"></div>
+      </fieldset>
+      <p class="answer-note hidden"></p>
+    </article>
+  </template>
+
+  <script src="script.js"></script>
+</body>
+</html>
